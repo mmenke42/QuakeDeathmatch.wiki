@@ -6,8 +6,22 @@ I made the level a little bit bigger, as well as added more points of cover, and
 
 ## Playtest 1 vs Playtest 2
 ![image](https://user-images.githubusercontent.com/100654943/198371283-26824bb6-86cb-4c1d-a4ce-2485619f9c1c.png)
+
+
+Average went down from 8.17 to 6.5.
+
+
 ![image](https://user-images.githubusercontent.com/100654943/198371530-67480d9b-78a1-4bcb-8022-9225e10f9956.png)
+
+
+Average went down from 9 to 6.5.
+
+
 ![image](https://user-images.githubusercontent.com/100654943/198371552-bff9add0-d3fc-4a4d-9123-e07c5519d187.png)
+
+
+Average went up from 8 to 8.5.
+
 ## Takeaways
 This playtest went a lot worse than I expected. Players did not enjoy the changes I implemented, or they did not significantly impact the gameplay.
 
